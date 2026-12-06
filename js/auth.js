@@ -42,13 +42,15 @@ function registrarUsuario() {
         },
         body: JSON.stringify(nuevoUsuario)
     })
-    .then(response => {
+    
+    .then(async response => {
         if (response.ok) {
             mensaje.innerHTML = "Usuario registrado con éxito--> Redirigiendo...";
             mensaje.style.color = "green";
             window.location.href = "login.html";
         } else {
-            mensaje.innerHTML = "Error al registrar el usuario en el servidor.";
+            let errorServidor = await response.text();
+            mensaje.innerHTML = "Error " + response.status + ": " + errorServidor;
             mensaje.style.color = "red";
         }
     })
@@ -113,4 +115,11 @@ function iniciarSesion() {
         mensaje.innerHTML = "Error de conexión con el servidor.";
         mensaje.style.color = "red";
     });
+}
+
+
+//cerrar sesión commit3
+function cerrarSesion() {
+    localStorage.clear(); //borra los datos de la memoria de navegacion, necesario para cerrar sesion de forma segura
+    window.location.href = "login.html"; //redirige a la pantalla de acceso
 }
