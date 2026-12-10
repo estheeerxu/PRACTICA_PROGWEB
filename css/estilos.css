@@ -1,0 +1,234 @@
+/* Fuentes Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f1f3;
+    background-image: linear-gradient(180deg, #faf4f6 0%, #f3e5e9 100%);
+    background-attachment: fixed;
+    color: #3a1c24;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+    color: #5e1224;
+    font-weight: 700;
+}
+
+.navbar.bg-dark {
+    background: linear-gradient(90deg, #3d0a16 0%, #661428 55%, #821d35 100%) !important;
+    border-bottom: 3px solid #c99768;
+    box-shadow: 0 4px 12px rgba(61, 10, 22, 0.25);
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    color: #fff6f8 !important;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: #f3dce2 !important;
+    font-weight: 500;
+    border-radius: 8px;
+    padding: 6px 12px;
+    margin: 0 3px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff !important;
+}
+
+.bg-light,
+.card {
+    background-color: #ffffff !important;
+    border: 1px solid #dfc5cd !important;
+    border-radius: 12px !important;
+    box-shadow: 0 6px 18px rgba(94, 18, 36, 0.08);
+}
+
+.card-header.bg-dark {
+    background: linear-gradient(90deg, #541020 0%, #7a1b32 100%) !important;
+    color: #fff8f9 !important;
+    border-bottom: 2px solid #c99768;
+    border-radius: 11px 11px 0 0 !important;
+}
+
+.table-responsive {
+    border-radius: 12px;
+    border: 1px solid #dfc5cd;
+    box-shadow: 0 6px 18px rgba(94, 18, 36, 0.08);
+    overflow-x: auto;
+    background-color: #ffffff;
+}
+
+.table {
+    margin-bottom: 0;
+    color: #3a1c24;
+    border-color: #ebd7dd !important;
+}
+
+.table-dark {
+    --bs-table-bg: #5e1224;
+    --bs-table-border-color: #7a1e34;
+    --bs-table-color: #ffffff;
+}
+
+.table-dark th {
+    background-color: #5e1224 !important;
+    color: #fff6f8 !important;
+    font-weight: 600;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #fbf5f7 !important;
+    color: #3a1c24;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    background-color: #ffffff !important;
+    color: #3a1c24;
+}
+
+.table tbody tr:hover > * {
+    background-color: #f3e2e7 !important;
+}
+
+/* Imágenes de coches en las tablas */
+table img {
+    width: 100px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #d6b2bd;
+}
+
+.form-label {
+    color: #5e1224;
+    font-weight: 600;
+}
+
+.form-control {
+    background-color: #ffffff;
+    border: 1.5px solid #d4b2bc;
+    border-radius: 8px;
+    color: #3a1c24;
+}
+
+.form-control:focus {
+    border-color: #821d35;
+    box-shadow: 0 0 0 0.22rem rgba(130, 29, 53, 0.2);
+}
+
+
+.btn {
+    border-radius: 8px !important;
+    font-weight: 500;
+    transition: background-color 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(94, 18, 36, 0.2);
+}
+
+/* Botón principal  */
+.btn-primary {
+    background-color: #6b152a !important;
+    border-color: #541020 !important;
+    color: #ffffff !important;
+}
+.btn-primary:hover {
+    background-color: #520f1f !important;
+}
+
+/* Botón acción positiva  */
+.btn-success {
+    background-color: #96223d !important;
+    border-color: #7a1a31 !important;
+    color: #ffffff !important;
+}
+.btn-success:hover {
+    background-color: #7d1b32 !important;
+}
+
+/* Botón editar */
+.btn-warning {
+    background-color: #d9a86c !important;
+    border-color: #c28f52 !important;
+    color: #3d1d0c !important;
+}
+.btn-warning:hover {
+    background-color: #c99658 !important;
+}
+
+/* Botón eliminar / cerrar sesión  */
+.btn-danger,
+.btn-outline-danger {
+    background-color: #a82433 !important;
+    border-color: #871b28 !important;
+    color: #ffffff !important;
+}
+.btn-danger:hover,
+.btn-outline-danger:hover {
+    background-color: #8c1c29 !important;
+}
+
+/* Botón secundario / deshabilitado */
+.btn-secondary,
+.btn-outline-secondary {
+    background-color: #d9c5cb !important;
+    border-color: #c4aab2 !important;
+    color: #573640 !important;
+}
+
+/* Icono del carrito en el navbar */
+.btn-outline-light,
+.btn-light {
+    background-color: rgba(255, 255, 255, 0.14) !important;
+    border-color: #e6c6cf !important;
+    color: #ffffff !important;
+}
+.btn-outline-light:hover {
+    background-color: #ffffff !important;
+    color: #5e1224 !important;
+}
+
+.alert {
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+#mapaUsuarios {
+    border-radius: 10px;
+    border: 2px solid #c9a4b0 !important;
+    overflow: hidden;
+}
+
+
+@media (max-width: 768px) {
+    table img {
+        width: 75px;
+        height: 50px;
+    }
+
+    #mapaUsuarios {
+        height: 320px !important;
+    }
+}
+
+
+.icono-coche-animado {
+    color: #d9a86c;
+    display: inline-block;
+    transition: transform 0.4s;
+}
+
+.navbar-brand:hover .icono-coche-animado {
+    transform: translateX(8px);
+}

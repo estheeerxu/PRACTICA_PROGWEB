@@ -20,7 +20,9 @@
 
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark"> <!--menu superior con fondo negro-->
         <div class="container-fluid">
-            <a class="navbar-brand" href="coches.html">AutoSegundaMano</a>
+            <a class="navbar-brand" href="coches.html">
+    <i class="fas fa-car icono-coche-animado me-2"></i>AutoSegundaMano
+</a>
 
             <!-- Botón hamburguesa para pantallas pequeñas (móviles) -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
@@ -57,17 +59,17 @@
     <div class="container mt-4">
         <h2 class="mb-4 text-center">Listado de Coches</h2>
 
-        <!-- Barra de buscador y filtros -->
+        <!-- Barra de buscador, filtros y ordenación por precio -->
         <div class="row g-3 mb-4 p-3 bg-light border rounded">
-            <div class="col-12 col-md-4">
-                <label for="buscadorTexto" class="form-label">Buscar por modelo o descripción:</label>
+            <div class="col-12 col-md-3">
+                <label for="buscadorTexto" class="form-label">Buscar modelo o descripción:</label>
                 <input type="text" id="buscadorTexto" class="form-control" placeholder="Ej: Seat, Toyota..." oninput="aplicarFiltros()">
             </div>
 
-            <div class="col-12 col-md-3">
+            <div class="col-12 col-md-2">
                 <label for="filtroCategoria" class="form-label">Categoría:</label>
                 <select id="filtroCategoria" class="form-control" onchange="aplicarFiltros()">
-                    <option value="">Todas las categorías</option>
+                    <option value="">Todas</option>
                 </select>
             </div>
 
@@ -76,12 +78,21 @@
                 <input type="number" id="filtroPrecioMax" class="form-control" placeholder="Ej: 15000" oninput="aplicarFiltros()">
             </div>
 
-            <div class="col-6 col-md-3">
+            <div class="col-6 col-md-2">
                 <label for="filtroEstado" class="form-label">Estado:</label>
                 <select id="filtroEstado" class="form-control" onchange="aplicarFiltros()">
                     <option value="">Todos</option>
                     <option value="Disponible">Disponible</option>
                     <option value="Comprado">Comprado</option>
+                </select>
+            </div>
+
+            <div class="col-12 col-md-3">
+                <label for="ordenPrecio" class="form-label">Ordenar por precio:</label>
+                <select id="ordenPrecio" class="form-control" onchange="aplicarFiltros()">
+                    <option value="">Sin ordenar</option>
+                    <option value="asc">Menor a mayor</option>
+                    <option value="desc">Mayor a menor</option>
                 </select>
             </div>
 

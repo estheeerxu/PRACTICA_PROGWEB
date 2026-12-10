@@ -92,6 +92,12 @@ function iniciarSesion() {
             let tokenRecibido = data.access_token || data.token;
             localStorage.setItem("token", tokenRecibido);
 
+            let idUsuario = (data.user && (data.user._id || data.user.id)) || data.idUser || data._id || data.id;
+            if (idUsuario) {
+            localStorage.setItem("idUser", String(idUsuario));
+            }
+
+
             // guardar datos del usuario si vienen en la respuesta o en el token
             if (data.user && data.user.username) {
                 localStorage.setItem("username", data.user.username);
@@ -123,3 +129,17 @@ function cerrarSesion() {
     localStorage.clear(); //borra los datos de la memoria de navegacion, necesario para cerrar sesion de forma segura
     window.location.href = "login.html"; //redirige a la pantalla de acceso
 }
+
+
+// rotección de páginas privadas (redirige a login.html si no hay token)
+function verificarSesion() {
+    let ruta = window.location.pathname;
+    let esPaginaPublica = ruta.includes("login.html") || ruta.includes("register.html");
+    let token = localStorage.getItem("token");
+
+    if (!esPaginaPublica && (!token || token === "undefined")) {
+        window.location.href = "login.html";
+    }
+}
+
+verificarSesion();
